@@ -1,11 +1,10 @@
 <p align="center">
- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=7c4dff&height=90&section=header"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:7c4dff,100:3b1f8f&height=200&section=header&text=G%C3%BCiniwer&fontSize=52&fontColor=ffffff&fontAlign=71&fontAlignY=16&rotate=13&desc=Analista%20de%20Dados%20%C2%B7%20BI%20%C2%B7%20Elastic%20Stack&descSize=17&descAlign=76&descAlignY=38&animation=fadeIn"/>
 </p>
 
-# 👩‍💻 Olá, eu me chamo Güiniwer
-
 <p align="center">
-  <em>Analista de Dados | Business Intelligence | Elastic Stack · Kibana | Desenvolvimento Front-end</em>
+  <a href="https://www.linkedin.com/in/guiniwer-bunol/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:guiniwerbunol@gmail.com"><img src="https://img.shields.io/badge/Email-7c4dff?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 <p align="center">
@@ -86,17 +85,10 @@ Minha trajetória une **dados, desenvolvimento e design**. Sou técnica em Jogos
 
 ---
 
-## 📫 Contato
-
-- 💼 LinkedIn: [linkedin.com/in/guiniwer-bunol](https://www.linkedin.com/in/guiniwer-bunol/)
-- 📧 Email: guiniwerbunol@gmail.com | guiniwermendess@gmail.com
-
----
-
 <p align="center">
  <strong><em>"Dados, código e design: tudo no mesmo lugar."</em></strong>
 </p>
 
 <p align="center">
- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=7c4dff&height=90&section=footer"/>
+ <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:7c4dff,100:3b1f8f&height=120&section=footer"/>
 </p>
