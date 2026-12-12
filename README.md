@@ -5,7 +5,7 @@
 # 👩‍💻 Olá, eu me chamo Güiniwer
 
 <p align="center">
-  <em>Estudante de Análise e Desenvolvimento de Sistemas | Front-end Developer | Web Designer em formação</em>
+  <em>Analista de Dados | Business Intelligence | Elastic Stack · Kibana | Desenvolvimento Front-end</em>
 </p>
 
 <p align="center">
@@ -13,64 +13,58 @@
 </p>
 
 ## Sobre mim
-Gosto muito de coisas que envolvam tecnologia, design e experiências digitais.  
-Atualmente foco em **desenvolvimento front-end** e **UX & UI**, onde consigo unir criatividade com lógica para criar interfaces modernas, intuitivas e funcionais.
 
-Sou muito comunicativa, organizada, focada em aprender e gosto de trabalhar em equipe. Tenho facilidade em me adaptar, buscar soluções e evoluir tecnicamente.
+Analista de Dados formada em **Análise e Desenvolvimento de Sistemas**, com atuação em **Business Intelligence** e **Inteligência de Dados**. Transformo dados em informações claras e confiáveis para apoiar decisões estratégicas, desde o tratamento e a estruturação até a construção de dashboards e indicadores.
 
-## 🚀 Interesses
-- 🎨 UI/UX Design  
-- 💻 Desenvolvimento Web  
-- ⚡ Front end
-- 🤖 Tecnologia e inovação  
+No dia a dia, trabalho com o **Elastic Stack**, usando Elasticsearch para consulta e análise de dados e Kibana para criar dashboards e visualizações que dão às áreas de negócio uma leitura clara e rápida dos indicadores.
+
+Minha trajetória une **dados, desenvolvimento e design**. Sou técnica em Jogos Digitais e qualificada em Desenvolvimento Front-end pelo SENAI, o que me permite criar painéis e aplicações que, além de funcionais, são intuitivos para quem os usa.
+
+## 🎯 Áreas de atuação
+- 📊 Business Intelligence e análise de dados
+- 📈 Dashboards e indicadores de desempenho (KPIs)
+- 💻 Desenvolvimento web front-end
+- 🎨 Prototipação, UI e UX
 
 ---
 
 ## Tecnologias
 
-### 🎨 Design
+### 📊 Dados & BI
 <p>
-  <img src="https://img.shields.io/badge/Figma-a259ff?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Canva-00c4cc?style=for-the-badge&logo=canva&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Photoshop-001e36?style=for-the-badge&logo=adobephotoshop&logoColor=31a8ff"/>
-  <img src="https://img.shields.io/badge/Adobe-ff0000?style=for-the-badge&logo=adobe&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kibana-005571?style=for-the-badge&logo=kibana&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Banco%20de%20Dados-003b57?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
-
----
-
-### 🎮 Games & Criação
-<p>
-  <img src="https://img.shields.io/badge/Blender-f5792a?style=for-the-badge&logo=blender&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Construct-00a693?style=for-the-badge&logo=construct3&logoColor=white"/>
-</p>
-
----
 
 ### 💻 Front-end
 <p>
   <img src="https://img.shields.io/badge/HTML5-ff5722?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-2196f3?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7c4dff?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <br>
   <img src="https://img.shields.io/badge/React-61dafb?style=for-the-badge&logo=react&logoColor=black"/>
   <img src="https://img.shields.io/badge/Vue.js-4fc08d?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Angular-dd0031?style=for-the-badge&logo=angular&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7c4dff?style=for-the-badge&logo=bootstrap&logoColor=white"/>
 </p>
 
----
-
-### ⚙️ Back-end & Dados
+### ⚙️ Back-end
 <p>
   <img src="https://img.shields.io/badge/Java-ff6f00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/API%20REST-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Banco%20de%20Dados-003b57?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
----
+### 🎨 Design & Criação
+<p>
+  <img src="https://img.shields.io/badge/Figma-a259ff?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Canva-00c4cc?style=for-the-badge&logo=canva&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Photoshop-001e36?style=for-the-badge&logo=adobephotoshop&logoColor=31a8ff"/>
+  <img src="https://img.shields.io/badge/Blender-f5792a?style=for-the-badge&logo=blender&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/>
+</p>
 
 ### 🔧 Ferramentas
 <p>
@@ -80,18 +74,29 @@ Sou muito comunicativa, organizada, focada em aprender e gosto de trabalhar em e
 
 ---
 
-## 🎯 Objetivo
-Crescer como desenvolvedora front-end, criando projetos que impactem pessoas e tragam experiências digitais memoráveis.
+## 🚀 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [**Rota+**](https://github.com/guiniwer/rota-plus) | Aplicação para rastreabilidade de entregas e ativos, criada para o desafio C.O.R.E.T.O da Prefeitura do Recife | React |
+| [**HueLab**](https://github.com/guiniwer/huelab) | Ferramenta de paletas de cores: gerador, montador e degradês | TypeScript |
+| [**Work Checklist**](https://github.com/guiniwer/work-checklist) | Checklist de trabalho com rotina diária, prazos, categorias e gráficos de desempenho | HTML · CSS · JS |
+| [**MobileTickets**](https://github.com/guiniwer/MobileTicketsIonic) | Sistema de gerenciamento de filas e triagem de atendimento | Angular · Ionic |
+| [**XPTracker**](https://github.com/guiniwer/XPTracker) | Rede social de avaliações de jogos | FastAPI · Flask |
 
 ---
 
-## Contato
+## 📫 Contato
 
-- 💼 LinkedIn: https://www.linkedin.com/in/guiniwer-bunol/
-- 📧 Email: guiniwerbunol@gmail.com | guiniwermendess@gmail.com 
+- 💼 LinkedIn: [linkedin.com/in/guiniwer-bunol](https://www.linkedin.com/in/guiniwer-bunol/)
+- 📧 Email: guiniwerbunol@gmail.com | guiniwermendess@gmail.com
 
 ---
 
 <p align="center">
- <strong> <em> "Design, código e ideias — tudo no mesmo lugar." </em> </strong> 
+ <strong><em>"Dados, código e design: tudo no mesmo lugar."</em></strong>
+</p>
+
+<p align="center">
+ <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=7c4dff&height=90&section=footer"/>
 </p>
