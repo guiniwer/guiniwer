@@ -7,10 +7,6 @@
   <a href="mailto:guiniwerbunol@gmail.com"><img src="https://img.shields.io/badge/Email-7c4dff?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-</p>
-
 ## Sobre mim
 
 Analista de Dados formada em **Análise e Desenvolvimento de Sistemas**, com atuação em **Business Intelligence** e **Inteligência de Dados**. Transformo dados em informações claras e confiáveis para apoiar decisões estratégicas, desde o tratamento e a estruturação até a construção de dashboards e indicadores.
